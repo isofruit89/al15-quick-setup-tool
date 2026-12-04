@@ -1,5 +1,5 @@
 AL15 Quick-Setup-Tool
-Version V1.7 (19.11.2026)
+Version V1.8 (04.12.2026)
 created by: M.Wingert - Solution Architect - ifm electronic vertrieb Deutschland GmbH
 Source code: https://github.com/isofruit89/al15-quick-setup-tool
 License: Apache License 2.0 (see LICENSE.txt)
